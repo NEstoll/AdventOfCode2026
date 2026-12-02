@@ -24,6 +24,7 @@ def solveDay(directory, part1, part2):
     inputs = ["/"+f[:-4] for f in sorted(os.listdir(directory)) if f.endswith(".txt") and f.find("-") == -1]
     for file in inputs:
         solveSingle(directory+file+".txt", directory+file+"-part1.txt", part1)
+    for file in inputs:
         solveSingle(directory+file+".txt", directory+file+"-part2.txt", part2)
     # solveSingle(directory+"/example.txt", directory+"/example-part1.txt", part1)
     # solveSingle(directory+"/input.txt", None, part1)
