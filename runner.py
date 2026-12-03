@@ -26,10 +26,6 @@ def solveDay(directory, part1, part2):
         solveSingle(directory+file+".txt", directory+file+"-part1.txt", part1)
     for file in inputs:
         solveSingle(directory+file+".txt", directory+file+"-part2.txt", part2)
-    # solveSingle(directory+"/example.txt", directory+"/example-part1.txt", part1)
-    # solveSingle(directory+"/input.txt", None, part1)
-    # solveSingle(directory+"/example.txt", directory+"/example-part2.txt", part2)
-    # solveSingle(directory+"/input.txt", None, part2)
 
 day = importlib.import_module(sys.argv[1]+"."+sys.argv[1])
 
